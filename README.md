@@ -1,49 +1,44 @@
-# Portfolio Profesional - CTO & Principal Web3 Architect
+# Pablo Sebastián Gómez — Founder & CTO | Web3 & AI Architect
 
-Este repositorio contiene el código fuente de mi portfolio profesional. El sitio web está diseñado para reflejar mi perfil como **CTO & Principal Web3 Architect** con enfoque en productos de Inteligencia Artificial e Infraestructura de Datos de alto rendimiento.
+Tarjeta profesional y portfolio de **Pablo Sebastián Gómez** (Buenos Aires, Argentina). Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero, actualmente enfocado en infraestructura EdTech, IA aplicada y protocolos verificables sobre **Stellar / Soroban**.
 
-## 🚀 Arquitectura y Proyectos Destacados
+- **Web institucional:** https://www.e4c.education
+- **Contacto:** pablo@e4c.education · +54 9 11 2634-8727
+- **GitHub:** https://github.com/pablosebastiangomez-dev
 
-*   **E4C (Education For Culture)**: Plataforma de incentivos EdTech gamificada construida sobre la red **Stellar**. Diseñé e implementé el motor de liquidación automatizada B2B usando **Stellar Disbursement Platform (SDP)**, procesando pagos en stablecoins (USDC), y utilicé **Pollar SDK** para abstracción de cuentas (onboarding de menores de edad con su Gmail escolar).
-*   **Asistente de IA en el Aula**: Asistente privacy-first para la automatización pedagógica, el cual procesa el dictado oral de docentes en lenguaje natural y genera pipelines de datos inmutables de presentismo en la blockchain.
-*   **NewsChain (Truth Tech Initiative)**: Arquitectura descentralizada para la trazabilidad y prueba de autenticidad en el periodismo digital, implementando capas de inmutabilidad para el registro de procedencia de la información.
+## Proyecto Principal
 
-## 🛠️ Matriz de Habilidades Técnicas
+### E4C — Educación para el Crecimiento (`https://www.e4c.education`)
+**Founder & CTO.** Plataforma EdTech/RegTech de gestión áulica y tutoría socrática con IA para escuelas secundarias de CABA, alineada a la **Ley EDI CABA** y a estándares de privacidad de datos (Leyes 25.326 y 26.061, seudonimización `student_hash`, cero PII on-chain).
+- **Tracción y validación:** piloto activo con +200 estudiantes · 2da Cohorte IncuBATe (GCBA) · Fase de consolidación *Vos Lo Hacés* · 2x SCF Instaward · Presentaciones en HackMeridian / Meridian y Tech Show VIP (Lisboa), y Stellar House (CDMX y São Paulo).
+- **Stack:** React 18, TypeScript, Vite, Tailwind CSS v4, Node.js, Supabase (PostgreSQL, Edge Functions, RLS), Stellar SDK, Soroban (Rust), Pollar, Passkeys, Vercel.
 
-*   **Web3 & Blockchain**: Stellar Network, Soroban Smart Contracts (Rust), Stellar Disbursement Platform (SDP), Pollar SDK (Account Abstraction).
-*   **Data Engineering & Enterprise**: Microsoft SQL Server, Optimización de Querys Complejas, ETL Pipelines, Trazabilidad de Datos Inmutables.
-*   **AI & Backend**: Integración de Modelos LLM, Node.js, TypeScript, Python (Pandas, NumPy).
-*   **Metodologías & Liderazgo**: Dirección de Equipos de IT, Arquitectura de Producto (PLG), Validación de Producto (Customer Discovery).
+## Otros Desarrollos en Curso
 
-## 📊 Demos y Dashboards Interactivos
+- **MagistraPass V3.0** *(en desarrollo)*  
+  Plataforma de credenciales verificables para docentes con ciclo de vida completo de emisión, renovación y revocación de certificados.  
+  *Stack:* Stellar, Soroban Smart Contracts (Rust), Pollar, React, TypeScript, Vitest, GitHub Actions CI, Vercel.
 
-El sitio web integra dashboards interactivos y herramientas financieras en tiempo real:
-1.  **Dashboard de Criptomonedas**: Seguimiento en tiempo real con datos de la API de CoinGecko.
-2.  **Dashboard de Análisis de Datos**: Visualización interactiva de ventas de videojuegos.
-3.  **Proyectos de Machine Learning**: Simulador de predicción de retención de clientes (Churn).
-4.  **Indicadores Financieros**: Índice de Miedo y Codicia (Fear & Greed Index) en tiempo real con renderizado de canvas dinámico.
-5.  **Conversor de Divisas**: Conversor interactivo integrado con tipos de cambio actualizados.
+- **MeritGate V2.0.0** *(en desarrollo)*  
+  Protocolo de acceso a eventos basado en mérito, reputación verificable y auditoría post-evento con IA.  
+  *Stack:* Stellar, Soroban Smart Contracts (Rust), Pollar, React, TypeScript, Vite, Node.js, Vercel.
 
-## 💻 Configuración Local
+- **NewsChain** *(archivo — Hackathon Media Party / Truth Tech Initiative)*  
+  MVP de trazabilidad y procedencia para periodismo digital.  
+  *Stack:* Solidity, MetaMask, Polygon Amoy.
 
-### Requisitos Previos
+## Matriz de Habilidades Técnicas
 
-Asegúrate de tener instalado [Node.js](https://nodejs.org/).
+- **Web3 & Identidad:** Stellar SDK, Soroban Smart Contracts (Rust), Pollar, Passkeys, Solidity.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS v4.
+- **Backend & Datos:** Node.js, Python (Pandas, NumPy), Supabase (PostgreSQL, Edge Functions, RLS), SQL Server, MySQL, Big Data / ETL.
+- **Infraestructura & Liderazgo:** Vercel, Docker, Git/GitHub, GitHub Actions CI, AWS Route 53, dirección de equipos IT y arquitectura privacy-first.
 
-### Pasos para Ejecutar
+## Desarrollo Local
 
-1. Instalar las dependencias del proyecto:
-   ```bash
-   npm install
-   ```
+Requiere **Node.js**.
 
-2. Iniciar el servidor local de desarrollo:
-   ```bash
-   npm start
-   ```
-
-3. Abrir el navegador en la dirección local indicada por `http-server` (usualmente `http://localhost:8080`).
-
-## 🌐 Despliegue
-
-El proyecto está optimizado y listo para ser desplegado de forma estática en plataformas como **Netlify** o **Vercel**. Contiene la configuración básica de Netlify en el archivo `netlify.toml`.
+```bash
+npm install
+npm start
+```

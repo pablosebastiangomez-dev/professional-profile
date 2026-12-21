@@ -3,496 +3,577 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pablo Sebastián Gómez | CTO & Principal Web3 Architect | AI & High-Availability Infrastructure</title>
-  <meta name="description" content="Perfil profesional de Pablo Sebastián Gómez, CTO & Principal Web3 Architect. Diseñador de infraestructura tecnológica de alta disponibilidad, contratos inteligentes (Soroban/Stellar) y pipelines de datos empresariales.">
+  <title>Pablo Sebastián Gómez — Founder &amp; CTO | Web3 &amp; AI Architect</title>
+  <meta name="description" content="Tarjeta profesional y portfolio de Pablo Sebastián Gómez (Buenos Aires, Argentina). Founder &amp; CTO de E4C. Más de 20 años en arquitectura de software, datos, IA aplicada y protocolos verificables sobre Stellar / Soroban.">
   <meta name="author" content="Pablo Sebastián Gómez">
-  
+
+  <meta property="og:title" content="Pablo Sebastián Gómez — Founder &amp; CTO | Web3 &amp; AI Architect">
+  <meta property="og:description" content="Infraestructura EdTech/RegTech, IA aplicada y protocolos verificables sobre Stellar / Soroban.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/preview.png">
+
   <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-  <link rel="icon" type="image/webp" sizes="32x32" href="img/favicon-32x32.webp">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-  <link rel="icon" type="image/webp" sizes="16x16" href="img/favicon-16x16.webp">
   <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
   <link rel="manifest" href="img/site.webmanifest">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=1.0.2">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css?v=2.0.0">
 </head>
 <body>
-  <header class="navbar">
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+
+  <header class="navbar" id="top-nav">
     <div class="navbar-container">
-      <div class="logo">
-        <a href="#hero">PSG <span class="logo-dot">.</span></a>
-      </div>
-      <nav>
+      <a href="#hero" class="brand-mark" aria-label="Inicio — Pablo Sebastián Gómez">
+        <span class="brand-monogram">PSG</span>
+        <span class="brand-name">Pablo Sebastián Gómez</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
         <ul>
-          <li><a href="#about">Trayectoria</a></li>
-          <li><a href="#e4c">Hitos</a></li>
-          <li><a href="#skills">Competencias</a></li>
-          <li><a href="#portfolio">Laboratorio</a></li>
-          <li><a href="#contact">Contacto</a></li>
+          <li><a href="#e4c">E4C</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#laboratorio">Laboratorio</a></li>
+          <li><a href="#contacto" class="nav-cta">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <section id="hero" class="hero">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-content">
-      <div class="badge-cto">
-        <span class="pulse-dot"></span> CTO &amp; Principal Web3 Architect
-      </div>
-      <h1>Pablo Sebastián Gómez</h1>
-      <h2>AI Products &amp; High-Performance Data Infrastructure</h2>
-      <p class="hero-subheadline">
-        Especialista en arquitecturas descentralizadas (Stellar/Soroban), pipelines de datos empresariales de alta disponibilidad y abstracción de complejidad Web3 para soluciones de impacto real y escala masiva.
-      </p>
-      <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary"><i class="fas fa-envelope"></i> Contactar</a>
-        <a href="https://www.linkedin.com/in/pablo-sebastian-gomez/" target="_blank" class="btn btn-outline"><i class="fab fa-linkedin-in"></i> Conectar en LinkedIn</a>
-      </div>
-    </div>
-  </section>
+  <main id="main-content">
+    <!-- HERO / TARJETA PROFESIONAL -->
+    <section id="hero" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-lead">
+          <p class="hero-location">Buenos Aires, Argentina</p>
+          <h1>Pablo Sebastián Gómez</h1>
+          <p class="hero-role">Founder &amp; CTO | Web3 &amp; AI Architect</p>
+          <p class="hero-summary">
+            Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero. Actualmente enfocado en infraestructura EdTech, IA aplicada y protocolos verificables sobre <strong>Stellar / Soroban</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#e4c" class="btn btn-primary">Ver proyecto principal</a>
+            <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Visitar e4c.education</a>
+          </div>
+        </div>
 
-  <!-- TECH MARQUEE -->
-  <div class="marquee-wrapper">
-    <div class="marquee-container">
-      <div class="marquee-content">
-        <span><i class="fab fa-ethereum"></i> STELLAR NETWORK</span>
-        <span><i class="fas fa-cube"></i> SOROBAN SMART CONTRACTS (RUST)</span>
-        <span><i class="fas fa-exchange-alt"></i> STELLAR DISBURSEMENT PLATFORM (SDP)</span>
-        <span><i class="fas fa-user-shield"></i> POLLAR SDK (ACCOUNT ABSTRACTION)</span>
-        <span><i class="fas fa-database"></i> MICROSOFT SQL SERVER</span>
-        <span><i class="fas fa-robot"></i> LLM &amp; AI INTEGRATION</span>
-        <span><i class="fas fa-random"></i> COMPLEX ETL PIPELINES</span>
-        <span><i class="fab fa-node-js"></i> NODE.JS &amp; TYPESCRIPT</span>
-        
-        <!-- Duplicado para loop infinito -->
-        <span><i class="fab fa-ethereum"></i> STELLAR NETWORK</span>
-        <span><i class="fas fa-cube"></i> SOROBAN SMART CONTRACTS (RUST)</span>
-        <span><i class="fas fa-exchange-alt"></i> STELLAR DISBURSEMENT PLATFORM (SDP)</span>
-        <span><i class="fas fa-user-shield"></i> POLLAR SDK (ACCOUNT ABSTRACTION)</span>
-        <span><i class="fas fa-database"></i> MICROSOFT SQL SERVER</span>
-        <span><i class="fas fa-robot"></i> LLM &amp; AI INTEGRATION</span>
-        <span><i class="fas fa-random"></i> COMPLEX ETL PIPELINES</span>
-        <span><i class="fab fa-node-js"></i> NODE.JS &amp; TYPESCRIPT</span>
-      </div>
-    </div>
-  </div>
-
-  <section id="about" class="about-section">
-    <div class="container-narrow">
-      <div class="section-header">
-        <span class="section-tag">Trayectoria</span>
-        <h3>Resumen Ejecutivo</h3>
-      </div>
-      <div class="executive-summary">
-        <p>
-          <strong>Principal Software Engineer y CTO</strong> con más de 20 años de trayectoria diseñando infraestructura tecnológica de <strong>alta disponibilidad</strong>, sistemas de bases de datos relacionales robustas y soluciones Web3 de <strong>impacto real</strong>. Mi enfoque combina la rigurosidad técnica de los sistemas transaccionales tradicionales (<strong>SQL Server</strong>, ETL complejos) con la innovación de la tecnología de registros distribuidos.
-        </p>
-        <p>
-          Como fundador y CTO de <strong>E4C (Education For Culture)</strong>, he diseñado y ejecutado la arquitectura Web3 y de Inteligencia Artificial que transforma variables de presentismo escolar en <strong>incentivos culturales líquidos</strong> utilizando la red Stellar. Mi experiencia abarca desde el despliegue de contratos inteligentes en <strong>Soroban</strong> hasta la integración de sistemas de pagos B2B automatizados (<strong>SDP</strong>), garantizando entornos corporativos estables y con <strong>cumplimiento normativo (compliance)</strong> para la protección de datos de menores.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section id="e4c" class="e4c-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Impacto</span>
-        <h3>Hitos de Arquitectura</h3>
-      </div>
-      
-        <div class="tab-container">
-          <div class="tabs">
-            <button class="tab-button active" data-tab="e4c-achievements"><i class="fas fa-award"></i> Logros E4C &amp; Proyectos</button>
-            <button class="tab-button" data-tab="e4c-gallery"><i class="fas fa-images"></i> Galería de Eventos</button>
-            <button class="tab-button" data-tab="e4c-video"><i class="fas fa-play-circle"></i> Video Institucional</button>
+        <aside class="profile-card" aria-label="Tarjeta de contacto profesional">
+          <div class="profile-card-header">
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              E4C — Piloto activo (+200 estudiantes)
+            </span>
           </div>
 
-          <div id="e4c-achievements" class="tab-content active">
-            <div class="e4c-intro">
-              <img src="img/Logo-con-mas-brillo.jpg" alt="E4C Logo" class="e4c-logo-header">
-              <h4>E4C: Infraestructura Tecnológica de Triple Impacto</h4>
+          <dl class="profile-meta">
+            <div class="profile-meta-row">
+              <dt>Web institucional</dt>
+              <dd>
+                <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">
+                  www.e4c.education
+                </a>
+              </dd>
             </div>
-            
-            <div class="achievements-grid">
-              <!-- Card 1 -->
-              <div class="achievement-item">
-                <div class="ach-header">
-                  <div class="ach-icon"><i class="fas fa-network-wired"></i></div>
-                  <h5>Arquitectura Web3 sin Fricción</h5>
-                </div>
-                <span class="ach-tech-focus">Foco: Pollar SDK &amp; SDP</span>
-                <ul class="ach-bullets">
-                  <li>Diseñé e implementé el motor de liquidación automatizada B2B de E4C utilizando **Stellar Disbursement Platform (SDP)**.</li>
-                  <li>Procesamiento programático instantáneo de pagos en stablecoins (**USDC**) a partners comerciales (cines, librerías) en el momento del canje.</li>
-                  <li>Integración de abstracción de cuentas mediante **Pollar SDK**, permitiendo el onboarding seguro de menores a través de su Gmail escolar institucional.</li>
-                  <li>Logro de fricción cripto cero y cumplimiento estricto de normativas de protección de datos digitales.</li>
-                </ul>
-              </div>
+            <div class="profile-meta-row">
+              <dt>Email</dt>
+              <dd>
+                <a href="mailto:pablo@e4c.education">pablo@e4c.education</a>
+              </dd>
+            </div>
+            <div class="profile-meta-row">
+              <dt>Teléfono / WhatsApp</dt>
+              <dd>
+                <a href="tel:+5491126348727">+54 9 11 2634-8727</a>
+              </dd>
+            </div>
+            <div class="profile-meta-row">
+              <dt>Código y perfil</dt>
+              <dd class="profile-links-inline">
+                <a href="https://github.com/pablosebastiangomez-dev" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/pablo-sebastian-gomez/" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
 
-              <!-- Card 2 -->
-              <div class="achievement-item">
-                <div class="ach-header">
-                  <div class="ach-icon"><i class="fas fa-microphone-alt"></i></div>
-                  <h5>Inteligencia Artificial en el Aula</h5>
-                </div>
-                <span class="ach-tech-focus">Foco: Dictado de Voz a Datos</span>
-                <ul class="ach-bullets">
-                  <li>Desarrollé un asistente de IA **privacy-first** orientado a la automatización pedagógica.</li>
-                  <li>Procesamiento del dictado en lenguaje natural de los docentes de forma segura y estructurada.</li>
-                  <li>Traducción de registros orales en pipelines de datos limpios para alimentar las métricas de presentismo en la blockchain.</li>
-                  <li>Eliminación del 100% de la carga administrativa manual del docente para el registro del presentismo.</li>
-                </ul>
-              </div>
+    <!-- PROYECTO PRINCIPAL: E4C -->
+    <section id="e4c" class="section section-e4c">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Proyecto Principal</h2>
+          <p class="section-lead">Infraestructura EdTech/RegTech diseñada desde cero con foco en privacidad y verificabilidad.</p>
+        </div>
 
-              <!-- Card 3 -->
-              <div class="achievement-item">
-                <div class="ach-header">
-                  <div class="ach-icon"><i class="fas fa-university"></i></div>
-                  <h5>Validación Institucional y Gubernamental</h5>
-                </div>
-                <span class="ach-tech-focus">Foco: CDMX &amp; CABA</span>
-                <ul class="ach-bullets">
-                  <li>Dirección técnica y defensa estratégica del protocolo ante aceleradoras internacionales del ecosistema.</li>
-                  <li>Participación activa en el programa **Track Scale - Código Alebrije** en la Ciudad de México.</li>
-                  <li>Presentación e impulso de la viabilidad de la plataforma ante legisladores de la Ciudad de Buenos Aires.</li>
-                  <li>Declaración del proyecto E4C de **interés tecnológico y educativo** por la legislatura.</li>
-                </ul>
-              </div>
-
-              <!-- Card 4 -->
-              <div class="achievement-item">
-                <div class="ach-header">
-                  <div class="ach-icon"><i class="fas fa-shield-alt"></i></div>
-                  <h5>NewsChain (Truth Tech Initiative)</h5>
-                </div>
-                <span class="ach-tech-focus">Foco: Trazabilidad &amp; Autenticidad</span>
-                <ul class="ach-bullets">
-                  <li>Creador de la arquitectura descentralizada para la trazabilidad y prueba de autenticidad en el periodismo digital.</li>
-                  <li>Implementación de capas de inmutabilidad robustas para el registro de procedencia de la información.</li>
-                  <li>Garantía de integridad de datos editoriales frente a la manipulación o alteración de registros históricos.</li>
-                  <li>Arquitectura previa load-bearing que sirvió como base para los sistemas de inmutabilidad actuales de E4C.</li>
-                </ul>
+        <article class="flagship-panel">
+          <div class="flagship-header">
+            <div class="flagship-identity">
+              <img src="img/Logo-con-mas-brillo.jpg" alt="Logotipo de E4C — Educación para el Crecimiento" class="e4c-logo">
+              <div>
+                <h3>E4C — Educación para el Crecimiento</h3>
+                <p class="flagship-role">Founder &amp; CTO · <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">https://www.e4c.education</a></p>
               </div>
             </div>
+            <span class="project-badge badge-live">En producción · Piloto CABA</span>
           </div>
 
-          <div id="e4c-gallery" class="tab-content">
-            <div class="carousel-container">
-              <div class="carousel-track-wrapper">
-                <div class="carousel-track">
-                  <!-- Slide 1 -->
-                  <div class="carousel-slide active" style="background-image: url('img/Presentacion en Stellar House Mexico.jpg');">
-                    <img src="img/Presentacion en Stellar House Mexico.jpg" alt="Presentación en Stellar House México" class="img-slide-stellar">
-                    <div class="carousel-caption">
-                      <h5>Stellar House México</h5>
-                      <p>Presentación de la arquitectura descentralizada de E4C y contratos inteligentes Soroban ante la comunidad regional.</p>
+          <p class="flagship-description">
+            Plataforma EdTech/RegTech de gestión áulica y tutoría socrática con IA para escuelas secundarias de CABA, alineada a la <strong>Ley EDI CABA</strong> y a estándares de privacidad de datos (Leyes 25.326 y 26.061, seudonimización <code>student_hash</code>, cero PII on-chain).
+          </p>
+
+          <div class="tab-container">
+            <div class="tabs" role="tablist" aria-label="Información de E4C">
+              <button class="tab-button active" role="tab" aria-selected="true" data-tab="e4c-overview">Tracción y Arquitectura</button>
+              <button class="tab-button" role="tab" aria-selected="false" data-tab="e4c-gallery">Galería de Eventos</button>
+              <button class="tab-button" role="tab" aria-selected="false" data-tab="e4c-video">Video Institucional</button>
+            </div>
+
+            <!-- Tab 1: Tracción y Stack -->
+            <div id="e4c-overview" class="tab-content active" role="tabpanel">
+              <div class="flagship-grid">
+                <div class="flagship-block">
+                  <h4>Tracción y validación</h4>
+                  <ul class="milestone-list">
+                    <li>
+                      <strong>Piloto activo con +200 estudiantes</strong>
+                      <span>Implementación real en escuelas secundarias de la Ciudad Autónoma de Buenos Aires.</span>
+                    </li>
+                    <li>
+                      <strong>2da Cohorte IncuBATe (GCBA) &amp; Vos Lo Hacés</strong>
+                      <span>Acompañamiento institucional del Gobierno de la Ciudad y fase de consolidación en <em>Vos Lo Hacés</em>.</span>
+                    </li>
+                    <li>
+                      <strong>2x SCF Instaward</strong>
+                      <span>Doble reconocimiento del Stellar Community Fund por desarrollo sobre la red Stellar.</span>
+                    </li>
+                    <li>
+                      <strong>Presentaciones internacionales y regionales</strong>
+                      <span>HackMeridian / Meridian y Tech Show VIP (Lisboa), y Stellar House (CDMX y São Paulo).</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="flagship-block">
+                  <h4>Privacidad y cumplimiento</h4>
+                  <ul class="compliance-list">
+                    <li>Alineación a la <strong>Ley EDI CABA</strong> para entornos educativos digitales.</li>
+                    <li>Protección de datos personales bajo <strong>Leyes 25.326 y 26.061</strong>.</li>
+                    <li>Seudonimización mediante <code>student_hash</code> con <strong>cero PII on-chain</strong>.</li>
+                    <li>Políticas de aislamiento de datos con PostgreSQL RLS y autenticación sin fricción con Passkeys / Pollar.</li>
+                  </ul>
+
+                  <h4 class="stack-heading">Stack tecnológico</h4>
+                  <ul class="tech-list" aria-label="Stack de E4C">
+                    <li>React 18</li>
+                    <li>TypeScript</li>
+                    <li>Vite</li>
+                    <li>Tailwind CSS v4</li>
+                    <li>Node.js</li>
+                    <li>Supabase (PostgreSQL, Edge Functions, RLS)</li>
+                    <li>Stellar SDK</li>
+                    <li>Soroban (Rust)</li>
+                    <li>Pollar</li>
+                    <li>Passkeys</li>
+                    <li>Vercel</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Galería de Eventos -->
+            <div id="e4c-gallery" class="tab-content" role="tabpanel">
+              <div class="carousel-container">
+                <div class="carousel-track-wrapper">
+                  <div class="carousel-track">
+                    <div class="carousel-slide active" style="background-image: url('img/Presentacion en Stellar House Mexico.jpg');">
+                      <img src="img/Presentacion en Stellar House Mexico.jpg" alt="Presentación de E4C en Stellar House México">
+                      <div class="carousel-caption">
+                        <h5>Stellar House México</h5>
+                        <p>Presentación de la arquitectura de E4C y contratos inteligentes Soroban ante la comunidad regional.</p>
+                      </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('img/Presentacion ante inversores en CDMX.jpg');">
+                      <img src="img/Presentacion ante inversores en CDMX.jpg" alt="Presentación ante inversores en Ciudad de México">
+                      <div class="carousel-caption">
+                        <h5>Presentación ante inversores en CDMX</h5>
+                        <p>Exposición de arquitectura, modelo operativo y tracción de E4C en Ciudad de México.</p>
+                      </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('img/Presentacion en Congreso de Educacion.jpg');">
+                      <img src="img/Presentacion en Congreso de Educacion.jpg" alt="Presentación en Congreso de Educación">
+                      <div class="carousel-caption">
+                        <h5>Congreso de Educación</h5>
+                        <p>Presentación ante referentes educativos y legisladores sobre gestión áulica con privacidad verificable.</p>
+                      </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('img/Presentacion en WIP Club 2.png');">
+                      <img src="img/Presentacion en WIP Club 2.png" alt="Presentación en WIP Club">
+                      <div class="carousel-caption">
+                        <h5>Presentación en WIP Club</h5>
+                        <p>Demostración técnica de integración con Stellar y validación junto a partners del ecosistema.</p>
+                      </div>
                     </div>
                   </div>
-                  <!-- Slide 2 -->
-                  <div class="carousel-slide" style="background-image: url('img/Presentacion ante inversores en CDMX.jpg');">
-                    <img src="img/Presentacion ante inversores en CDMX.jpg" alt="Presentación ante inversores en CDMX" class="img-slide-cdmx">
-                    <div class="carousel-caption">
-                      <h5>Ronda de Inversores en CDMX</h5>
-                      <p>Pitch estratégico y defensa de tracción del protocolo en el programa Track Scale - Código Alebrije.</p>
-                    </div>
+                </div>
+
+                <button class="carousel-prev" type="button" aria-label="Imagen anterior"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                <button class="carousel-next" type="button" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+
+                <div class="carousel-dots" aria-label="Selector de diapositivas">
+                  <button type="button" class="carousel-dot active" data-index="0" aria-label="Ver foto 1"></button>
+                  <button type="button" class="carousel-dot" data-index="1" aria-label="Ver foto 2"></button>
+                  <button type="button" class="carousel-dot" data-index="2" aria-label="Ver foto 3"></button>
+                  <button type="button" class="carousel-dot" data-index="3" aria-label="Ver foto 4"></button>
+                </div>
+              </div>
+              <p class="gallery-hint">Hacé clic sobre cualquier fotografía para ampliarla.</p>
+            </div>
+
+            <!-- Tab 3: Video Institucional -->
+            <div id="e4c-video" class="tab-content" role="tabpanel">
+              <div class="video-wrapper">
+                <div class="video-container">
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/xlprp3AqJgc" title="Presentación Institucional E4C" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- OTROS DESARROLLOS EN CURSO -->
+    <section id="proyectos" class="section section-projects">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Otros Desarrollos en Curso</h2>
+          <p class="section-lead">Protocolos verificables, identidad digital e iniciativas de trazabilidad.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-top">
+              <h3>MagistraPass <code class="version-tag">V3.0</code></h3>
+              <span class="project-badge badge-dev">En desarrollo</span>
+            </div>
+            <p class="project-desc">
+              Plataforma de credenciales verificables para docentes con ciclo de vida completo de emisión, renovación y revocación de certificados.
+            </p>
+            <div class="project-stack">
+              <ul class="tech-list" aria-label="Stack de MagistraPass V3.0">
+                <li>Stellar</li>
+                <li>Soroban Smart Contracts (Rust)</li>
+                <li>Pollar</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vitest</li>
+                <li>GitHub Actions CI</li>
+                <li>Vercel</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <h3>MeritGate <code class="version-tag">V2.0.0</code></h3>
+              <span class="project-badge badge-dev">En desarrollo</span>
+            </div>
+            <p class="project-desc">
+              Protocolo de acceso a eventos basado en mérito, reputación verificable y auditoría post-evento con IA.
+            </p>
+            <div class="project-stack">
+              <ul class="tech-list" aria-label="Stack de MeritGate V2.0.0">
+                <li>Stellar</li>
+                <li>Soroban Smart Contracts (Rust)</li>
+                <li>Pollar</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>Node.js</li>
+                <li>Vercel</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card project-card-archive">
+            <div class="project-card-top">
+              <h3>NewsChain</h3>
+              <span class="project-badge badge-archive">Archivo</span>
+            </div>
+            <p class="project-context">Hackathon Media Party / Truth Tech Initiative</p>
+            <p class="project-desc">
+              MVP de trazabilidad y procedencia para periodismo digital orientado a verificar autoría e integridad de contenidos.
+            </p>
+            <div class="project-stack">
+              <ul class="tech-list" aria-label="Stack de NewsChain">
+                <li>Solidity</li>
+                <li>MetaMask</li>
+                <li>Polygon Amoy</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATRIZ DE HABILIDADES TÉCNICAS -->
+    <section id="habilidades" class="section section-skills">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Matriz de Habilidades Técnicas</h2>
+          <p class="section-lead">Especialización construida en más de 20 años de operación financiera y arquitectura de producto.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fas fa-shield-halved" aria-hidden="true"></i>
+              <h3>Web3 &amp; Identidad</h3>
+            </div>
+            <ul class="tech-list">
+              <li>Stellar SDK</li>
+              <li>Soroban Smart Contracts (Rust)</li>
+              <li>Pollar</li>
+              <li>Passkeys</li>
+              <li>Solidity</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fas fa-layer-group" aria-hidden="true"></i>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="tech-list">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Vite</li>
+              <li>Tailwind CSS v4</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fas fa-database" aria-hidden="true"></i>
+              <h3>Backend &amp; Datos</h3>
+            </div>
+            <ul class="tech-list">
+              <li>Node.js</li>
+              <li>Python (Pandas, NumPy)</li>
+              <li>Supabase (PostgreSQL, Edge Functions, RLS)</li>
+              <li>SQL Server</li>
+              <li>MySQL</li>
+              <li>Big Data / ETL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <i class="fas fa-server" aria-hidden="true"></i>
+              <h3>Infraestructura &amp; Liderazgo</h3>
+            </div>
+            <ul class="tech-list">
+              <li>Vercel</li>
+              <li>Docker</li>
+              <li>Git / GitHub</li>
+              <li>GitHub Actions CI</li>
+              <li>AWS Route 53</li>
+              <li>Dirección de equipos IT</li>
+              <li>Arquitectura privacy-first</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LABORATORIO DE DATOS & DEMOS -->
+    <section id="laboratorio" class="section section-lab">
+      <div class="container">
+        <div class="section-heading section-heading-dark">
+          <h2>Laboratorio de Datos &amp; Demos</h2>
+          <p class="section-lead">Experimentos interactivos de análisis cuantitativo, modelos predictivos e indicadores en tiempo real.</p>
+        </div>
+
+        <div class="tab-container tab-container-dark">
+          <div class="tabs" role="tablist" aria-label="Demos interactivos">
+            <button class="tab-button active" role="tab" aria-selected="true" data-tab="crypto">Terminal Cuantitativa</button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="data-analysis">Ingesta &amp; EDA</button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="ml-projects">Predictor de Riesgo</button>
+            <button class="tab-button" role="tab" aria-selected="false" data-tab="market-tools">Sentimiento &amp; Paridades</button>
+          </div>
+
+          <div id="crypto" class="tab-content active" role="tabpanel">
+            <div class="dashboard-card">
+              <div class="dashboard-card-header">
+                <h3>Terminal Cuantitativa de Activos Digitales</h3>
+                <p>Cotizaciones en tiempo real con contingencia automática ante límites de API REST.</p>
+              </div>
+              <div class="dashboard-container">
+                <iframe src="dashboard-crypto.html" title="Terminal Cuantitativa de Activos Digitales" class="dashboard-iframe" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <div id="data-analysis" class="tab-content" role="tabpanel">
+            <div class="dashboard-card">
+              <div class="dashboard-card-header">
+                <h3>Ingesta &amp; Análisis Exploratorio</h3>
+                <p>Visualización interactiva de series de mercado y patrones de consumo global.</p>
+              </div>
+              <div class="dashboard-container">
+                <iframe src="dashboard-data-analysis.html" title="Ingesta y Análisis Exploratorio" class="dashboard-iframe" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <div id="ml-projects" class="tab-content" role="tabpanel">
+            <div class="dashboard-card">
+              <div class="dashboard-card-header">
+                <h3>Simulador Predictivo de Riesgo</h3>
+                <p>Inferencia interactiva para estimación de retención y métricas operativas.</p>
+              </div>
+              <div class="dashboard-container">
+                <iframe src="dashboard-ml-projects.html" title="Simulador Predictivo de Riesgo" class="dashboard-iframe" loading="lazy"></iframe>
+              </div>
+            </div>
+          </div>
+
+          <div id="market-tools" class="tab-content" role="tabpanel">
+            <div class="market-tools-grid">
+              <div class="indicator-card">
+                <h3>Índice Fear &amp; Greed</h3>
+                <canvas id="fng-gauge" width="300" height="150"></canvas>
+                <p id="fng-value" class="fng-val">Valor: --</p>
+                <p id="fng-classification" class="fng-class">Clasificación: --</p>
+                <p class="src-note">Fuente: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener noreferrer">alternative.me</a></p>
+              </div>
+
+              <div class="converter-card" id="converter">
+                <h3>Conversor Multidivisa</h3>
+                <div class="converter-inputs">
+                  <div class="input-box">
+                    <label for="convert-amount">Monto</label>
+                    <input type="number" id="convert-amount" value="1" min="0.01" step="0.01">
                   </div>
-                  <!-- Slide 3 -->
-                  <div class="carousel-slide" style="background-image: url('img/Presentacion en Congreso de Educacion.jpg');">
-                    <img src="img/Presentacion en Congreso de Educacion.jpg" alt="Presentación en Congreso de Educación" class="img-slide-congreso">
-                    <div class="carousel-caption">
-                      <h5>Congreso de Educación</h5>
-                      <p>Exposición ante legisladores y pedagogos sobre el incentivo inmutable para variables de presentismo escolar.</p>
-                    </div>
+                  <div class="input-box">
+                    <label for="convert-from">De</label>
+                    <select id="convert-from"></select>
                   </div>
-                  <!-- Slide 4 -->
-                  <div class="carousel-slide" style="background-image: url('img/Presentacion en WIP Club 2.png');">
-                    <img src="img/Presentacion en WIP Club 2.png" alt="Presentación en WIP Club" class="img-slide-wip">
-                    <div class="carousel-caption">
-                      <h5>Presentación en WIP Club</h5>
-                      <p>Validación de la integración de Stellar Disbursement Platform (SDP) con partners comerciales del ecosistema.</p>
-                    </div>
+                  <button type="button" id="swap-currencies" class="swap-button" aria-label="Invertir monedas">
+                    <i class="fas fa-arrow-right-arrow-left" aria-hidden="true"></i>
+                  </button>
+                  <div class="input-box">
+                    <label for="convert-to">A</label>
+                    <select id="convert-to"></select>
                   </div>
                 </div>
-              </div>
-              
-              <!-- Controles -->
-              <button class="carousel-prev" aria-label="Anterior">&lt;</button>
-              <button class="carousel-next" aria-label="Siguiente">&gt;</button>
-              
-              <!-- Indicadores -->
-              <div class="carousel-dots">
-                <span class="carousel-dot active" data-index="0"></span>
-                <span class="carousel-dot" data-index="1"></span>
-                <span class="carousel-dot" data-index="2"></span>
-                <span class="carousel-dot" data-index="3"></span>
-              </div>
-            </div>
-          </div>
-
-          <div id="e4c-video" class="tab-content">
-            <div class="video-card">
-              <h4>Presentación Institucional E4C</h4>
-              <p>Demostración práctica del funcionamiento de la arquitectura Web3 y el impacto social del protocolo.</p>
-              <div class="video-container">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/xlprp3AqJgc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-              </div>
-            </div>
-          </div>
-        </div>
-    </div>
-  </section>
-
-  <section id="skills" class="skills-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Competencias</span>
-        <h3>Matriz de Habilidades Técnicas</h3>
-      </div>
-      
-      <div class="skills-matrix-wrapper">
-        <div class="skills-matrix-grid">
-          <!-- Layer 1 -->
-          <div class="matrix-card">
-            <div class="matrix-card-header">
-              <i class="fas fa-link"></i>
-              <h4>Web3 &amp; Blockchain</h4>
-            </div>
-            <div class="matrix-tags">
-              <span class="skill-badge">Stellar Network</span>
-              <span class="skill-badge">Soroban Smart Contracts (Rust)</span>
-              <span class="skill-badge">Stellar Disbursement Platform (SDP)</span>
-              <span class="skill-badge">Pollar SDK (Account Abstraction)</span>
-            </div>
-          </div>
-          <!-- Layer 2 -->
-          <div class="matrix-card">
-            <div class="matrix-card-header">
-              <i class="fas fa-database"></i>
-              <h4>Data Engineering &amp; Enterprise</h4>
-            </div>
-            <div class="matrix-tags">
-              <span class="skill-badge">Microsoft SQL Server (Principal)</span>
-              <span class="skill-badge">Optimización de Querys Complejas</span>
-              <span class="skill-badge">ETL Pipelines</span>
-              <span class="skill-badge">Trazabilidad de Datos Inmutables</span>
-            </div>
-          </div>
-          <!-- Layer 3 -->
-          <div class="matrix-card">
-            <div class="matrix-card-header">
-              <i class="fas fa-brain"></i>
-              <h4>AI &amp; Backend</h4>
-            </div>
-            <div class="matrix-tags">
-              <span class="skill-badge">Integración de Modelos LLM</span>
-              <span class="skill-badge">Node.js</span>
-              <span class="skill-badge">TypeScript</span>
-              <span class="skill-badge">Python (Pandas, NumPy)</span>
-            </div>
-          </div>
-          <!-- Layer 4 -->
-          <div class="matrix-card">
-            <div class="matrix-card-header">
-              <i class="fas fa-project-diagram"></i>
-              <h4>Liderazgo &amp; Producto</h4>
-            </div>
-            <div class="matrix-tags">
-              <span class="skill-badge">Dirección de Equipos IT</span>
-              <span class="skill-badge">Arquitectura de Producto (PLG)</span>
-              <span class="skill-badge">Validación de Producto (Customer Discovery)</span>
-              <span class="skill-badge">Cumplimiento Normativo (Compliance)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio" class="portfolio-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Sandbox</span>
-        <h3>Laboratorio de Datos &amp; Demos</h3>
-      </div>
-      
-      <div class="tab-container">
-        <div class="tabs">
-          <button class="tab-button active" data-tab="crypto"><i class="fas fa-chart-line"></i> Monitor Cripto</button>
-          <button class="tab-button" data-tab="data-analysis"><i class="fas fa-chart-pie"></i> Análisis Exploratorio</button>
-          <button class="tab-button" data-tab="ml-projects"><i class="fas fa-brain"></i> Simulador ML</button>
-          <button class="tab-button" data-tab="market-tools"><i class="fas fa-tools"></i> Herramientas de Mercado</button>
-        </div>
-
-        <div id="crypto" class="tab-content active">
-          <div class="dashboard-card">
-            <div class="dashboard-card-header">
-              <h4>Dashboard de Criptomonedas</h4>
-              <p>Seguimiento en tiempo real de cotizaciones de mercado, consumiendo APIs públicas con contingencia automática.</p>
-            </div>
-            <div class="dashboard-container">
-              <iframe src="dashboard-crypto.html" class="dashboard-iframe" loading="lazy"></iframe>
-            </div>
-          </div>
-        </div>
-        
-        <div id="data-analysis" class="tab-content">
-          <div class="dashboard-card">
-            <div class="dashboard-card-header">
-              <h4>Análisis de Datos y Visualización</h4>
-              <p>Exploración y análisis de tendencias globales, cargando conjuntos de datos de mercados bursátiles y gaming.</p>
-            </div>
-            <div class="dashboard-container">
-              <iframe src="dashboard-data-analysis.html" class="dashboard-iframe" loading="lazy"></iframe>
-            </div>
-          </div>
-        </div>
-
-        <div id="ml-projects" class="tab-content">
-          <div class="dashboard-card">
-            <div class="dashboard-card-header">
-              <h4>Modelos Predictivos interactivos</h4>
-              <p>Simulador en tiempo real de algoritmos de Machine Learning (XGBoost/Random Forest) para retención de clientes.</p>
-            </div>
-            <div class="dashboard-container">
-              <iframe src="dashboard-ml-projects.html" class="dashboard-iframe" loading="lazy"></iframe>
-            </div>
-          </div>
-        </div>
-
-        <div id="market-tools" class="tab-content">
-          <div class="market-tools-grid">
-            <!-- Fear & Greed -->
-            <div class="indicator-card">
-              <h3>Índice Fear &amp; Greed</h3>
-              <canvas id="fng-gauge" width="300" height="150"></canvas>
-              <p id="fng-value" class="fng-val">Valor: --</p>
-              <p id="fng-classification" class="fng-class">Clasificación: --</p>
-              <p class="src-note">Fuente: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank">alternative.me</a></p>
-            </div>
-            <!-- Converter -->
-            <div class="converter-card" id="converter">
-              <h3>Conversor Multidivisa</h3>
-              <div class="converter-inputs">
-                <div class="input-box">
-                  <label for="convert-amount">Monto:</label>
-                  <input type="number" id="convert-amount" value="1" min="0.01" step="0.01">
-                </div>
-                <div class="input-box">
-                  <label for="convert-from">De:</label>
-                  <select id="convert-from"></select>
-                </div>
-                <div class="swap-icon"><i class="fas fa-exchange-alt"></i></div>
-                <div class="input-box">
-                  <label for="convert-to">A:</label>
-                  <select id="convert-to"></select>
+                <div class="result-box">
+                  <p id="conversion-result">Calculando conversión...</p>
                 </div>
               </div>
-              <div class="result-box">
-                <p id="conversion-result">Calculando conversión...</p>
-              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact" class="contact-section">
-    <div class="container-narrow">
-      <div class="section-header text-center">
-        <span class="section-tag">Conectar</span>
-        <h3>Contacto</h3>
-        <p>¿Interesado en colaborar, estructurar soluciones de infraestructura o explorar consultorías de arquitectura?</p>
-      </div>
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-contact">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Contacto</h2>
+          <p class="section-lead">
+            Disponible para alianzas institucionales en EdTech/RegTech, arquitectura de protocolos sobre Stellar / Soroban y consultoría técnica.
+          </p>
 
-      <form action="https://formspree.io/f/xkgdqywl" method="POST" class="contact-form">
-        <div class="form-row">
+          <ul class="contact-direct-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:pablo@e4c.education">pablo@e4c.education</a>
+            </li>
+            <li>
+              <span class="contact-label">Teléfono / WhatsApp</span>
+              <a href="tel:+5491126348727">+54 9 11 2634-8727</a>
+            </li>
+            <li>
+              <span class="contact-label">Web institucional</span>
+              <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">https://www.e4c.education</a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/pablosebastiangomez-dev" target="_blank" rel="noopener noreferrer">github.com/pablosebastiangomez-dev</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/pablo-sebastian-gomez/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pablo-sebastian-gomez</a>
+            </li>
+          </ul>
+        </div>
+
+        <form action="https://formspree.io/f/xkgdqywl" method="POST" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">Nombre</label>
+              <input id="contact-name" type="text" name="name" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" type="email" name="email" placeholder="nombre@organizacion.com" required>
+            </div>
+          </div>
           <div class="form-group">
-            <input type="text" name="name" placeholder="Nombre" required>
+            <label for="contact-message">Mensaje</label>
+            <textarea id="contact-message" name="message" placeholder="Contame sobre tu proyecto, consulta o propuesta..." required></textarea>
           </div>
-          <div class="form-group">
-            <input type="email" name="email" placeholder="Email" required>
-          </div>
-        </div>
-        <div class="form-group">
-          <textarea name="message" placeholder="Mensaje" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje de Negocios</button>
-      </form>
-    </div>
-  </section>
+          <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <!-- Columna 1: Brand/Firma -->
-      <div class="footer-col brand-col">
-        <div class="logo">
-          <a href="#hero">PSG <span class="logo-dot">.</span></a>
-        </div>
-        <p class="brand-tagline">
-          Architecting decentralized infrastructure and high-performance data systems.
-        </p>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Pablo Sebastián Gómez</strong>
+        <span>Founder &amp; CTO | Web3 &amp; AI Architect · Buenos Aires, Argentina</span>
       </div>
-      
-      <!-- Columna 2: Navegación Rápida -->
-      <div class="footer-col nav-col">
-        <h4>Navegación</h4>
-        <ul>
-          <li><a href="#about"><i class="fas fa-chevron-right"></i> Trayectoria</a></li>
-          <li><a href="#e4c"><i class="fas fa-chevron-right"></i> Hitos de Impacto</a></li>
-          <li><a href="#skills"><i class="fas fa-chevron-right"></i> Competencias</a></li>
-          <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> Laboratorio</a></li>
-        </ul>
+      <div class="footer-links">
+        <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">E4C</a>
+        <a href="https://github.com/pablosebastiangomez-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/pablo-sebastian-gomez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:pablo@e4c.education">pablo@e4c.education</a>
       </div>
-
-      <!-- Columna 3: Ecosistema & Social -->
-      <div class="footer-col social-col">
-        <h4>Ecosistema</h4>
-        <ul class="social-links-list">
-          <li><a href="https://github.com/pablosebastiangomez-dev" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/pablo-sebastian-gomez/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-          <li><a href="https://www.instagram.com/education4culture/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
-          <li><a href="mailto:aspablogomez@gmail.com"><i class="fas fa-envelope"></i> Email</a></li>
-        </ul>
-      </div>
-
-      <!-- Columna 4: Status/Web3 Node -->
-      <div class="footer-col status-col">
-        <h4>Status del Nodo</h4>
-        <div class="status-node-card">
-          <div class="status-indicator">
-            <span class="pulse-green-dot"></span>
-            <span class="status-text">Fully Available for Core Consulting</span>
-          </div>
-          <p class="node-subtext">Stellar Soroban Sandbox Node Gateway active.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Barra inferior legal -->
-    <div class="footer-legal">
-      <div class="container footer-legal-container">
-        <p class="copyright">&copy; 2026 - Pablo Sebastián Gómez. Todos los derechos reservados.</p>
-        <p class="legal-tagline">Engineered with clean code &amp; architecture</p>
-      </div>
+      <p class="footer-copy">&copy; 2026 Pablo Sebastián Gómez.</p>
     </div>
   </footer>
 
-  <!-- Lightbox Modal para visualizar fotos en tamaño completo -->
-  <div id="lightbox-modal" class="lightbox">
-    <span class="lightbox-close" id="lightbox-close-btn">&times;</span>
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía">
+    <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Cerrar vista ampliada">&times;</button>
     <img class="lightbox-content" id="lightbox-img" alt="Vista en tamaño completo">
     <div id="lightbox-caption" class="lightbox-caption"></div>
   </div>
 
-  <script src="main.js"></script>
-  <a href="#hero" id="back-to-top" class="back-to-top" aria-label="Volver arriba">↑</a>
+  <a href="#hero" id="back-to-top" class="back-to-top" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <script src="main.js?v=2.0.0"></script>
 </body>
 </html>
