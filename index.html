@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=4.1.0">
+  <link rel="stylesheet" href="style.css?v=4.2.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido principal</a>
@@ -57,8 +57,8 @@
       <div class="container hero-layout">
         <div class="hero-content">
           <p class="hero-meta">CABA, Argentina · Founder &amp; CTO</p>
-          <h1>Pablo Sebastián Gómez</h1>
-          <p class="hero-role">Principal Web3 &amp; AI Architect</p>
+          <h1>Pablo Sebastián <em class="title-serif accent-olive">Gómez</em></h1>
+          <p class="hero-role">Principal <em class="title-serif accent-violet">Web3 &amp; AI</em> Architect</p>
           <p class="hero-summary">
             Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero, combinados con docencia secundaria en CABA. Enfocado en infraestructura EdTech/RegTech, IA aplicada y protocolos verificables sobre <strong>Stellar / Soroban</strong>.
           </p>
@@ -102,15 +102,24 @@
       </div>
     </section>
 
+    <!-- MATRIZ DE PUNTOS MINIMALISTA (CONTENEDOR ACOTADO) -->
+    <div class="matrix-band" aria-hidden="true">
+      <div class="container">
+        <div class="matrix-frame">
+          <canvas id="dot-matrix-canvas" class="dot-matrix-canvas"></canvas>
+        </div>
+      </div>
+    </div>
+
     <!-- PROYECTO PRINCIPAL: ABANICO HORIZONTAL TASTE LABS CON E4C AL CENTRO -->
     <section id="e4c" class="section section-alt">
       <div class="container">
-        <div class="section-heading">
-          <h2>Proyecto Principal</h2>
+        <div class="section-heading reveal">
+          <h2>Proyecto <em class="title-serif accent-olive">Principal</em></h2>
           <p class="section-lead">E4C al centro de la arquitectura: gestión áulica, tutoría socrática con IA y privacidad verificable.</p>
         </div>
 
-        <div class="architecture-fan" aria-label="Arquitectura y núcleo de E4C">
+        <div class="architecture-fan reveal" aria-label="Arquitectura y núcleo de E4C">
           <!-- Placa izquierda: Privacidad y RegTech -->
           <aside class="fan-card fan-card-side fan-card-left">
             <span class="fan-card-kicker">Privacidad &amp; RegTech</span>
@@ -141,7 +150,7 @@
               </div>
               <div class="e4c-center-title">
                 <span class="fan-card-kicker kicker-olive">Founder &amp; CTO · Piloto activo</span>
-                <h3>E4C — Educación para el Crecimiento</h3>
+                <h3>E4C — <em class="title-serif accent-olive">Educación para el Crecimiento</em></h3>
               </div>
             </header>
 
@@ -179,7 +188,7 @@
         </div>
 
         <!-- Banda de tracción y validación -->
-        <div class="traction-strip" aria-label="Tracción y validación institucional de E4C">
+        <div class="traction-strip reveal" aria-label="Tracción y validación institucional de E4C">
           <div class="traction-item">
             <span class="traction-label">Adopción</span>
             <strong>+200 estudiantes en CABA</strong>
@@ -207,13 +216,13 @@
     <!-- OTROS DESARROLLOS EN CURSO (SIN URLs) -->
     <section id="proyectos" class="section">
       <div class="container">
-        <div class="section-heading">
-          <h2>Otros Desarrollos en Curso</h2>
+        <div class="section-heading reveal">
+          <h2>Otros Desarrollos <em class="title-serif accent-violet">en Curso</em></h2>
           <p class="section-lead">Protocolos verificables de credenciales, reputación e integridad documental.</p>
         </div>
 
         <div class="projects-list">
-          <article class="project-row">
+          <article class="project-row reveal">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>MagistraPass</h3>
@@ -229,7 +238,7 @@
             </div>
           </article>
 
-          <article class="project-row">
+          <article class="project-row reveal">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>MeritGate</h3>
@@ -245,7 +254,7 @@
             </div>
           </article>
 
-          <article class="project-row project-row-archive">
+          <article class="project-row project-row-archive reveal">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>NewsChain</h3>
@@ -267,13 +276,13 @@
     <!-- TRAYECTORIA -->
     <section id="trayectoria" class="section section-alt">
       <div class="container">
-        <div class="section-heading">
-          <h2>Trayectoria</h2>
+        <div class="section-heading reveal">
+          <h2>Trayectoria <em class="title-serif accent-olive">profesional</em></h2>
           <p class="section-lead">Sistemas críticos en operaciones financieras y práctica directa en educación secundaria.</p>
         </div>
 
         <div class="trajectory-grid">
-          <article class="surface-card">
+          <article class="surface-card reveal">
             <span class="trajectory-kicker">Sector financiero · +20 años</span>
             <h3>Sistemas y operaciones financieras</h3>
             <p>
@@ -281,7 +290,7 @@
             </p>
           </article>
 
-          <article class="surface-card">
+          <article class="surface-card reveal">
             <span class="trajectory-kicker">Educación pública y privada · CABA</span>
             <h3>Docencia secundaria en CABA</h3>
             <p>
@@ -295,12 +304,12 @@
     <!-- STACK TÉCNICO -->
     <section id="habilidades" class="section">
       <div class="container">
-        <div class="section-heading">
-          <h2>Stack Técnico</h2>
+        <div class="section-heading reveal">
+          <h2>Stack <em class="title-serif accent-violet">Técnico</em></h2>
           <p class="section-lead">Tecnologías principales en producción, infraestructura y arquitectura de protocolos.</p>
         </div>
 
-        <div class="skills-table">
+        <div class="skills-table reveal">
           <div class="skill-row">
             <h3>Web3 &amp; Identidad</h3>
             <p class="mono-stack-line">Stellar SDK · Soroban (Rust) · Pollar · Passkeys · Solidity</p>
@@ -323,9 +332,9 @@
 
     <!-- CONTACTO -->
     <section id="contacto" class="section section-alt">
-      <div class="container contact-layout">
+      <div class="container contact-layout reveal">
         <div class="contact-info">
-          <h2>Contacto</h2>
+          <h2>Contacto <em class="title-serif accent-olive">directo</em></h2>
           <p class="section-lead">
             Disponible para alianzas institucionales en EdTech/RegTech, arquitectura sobre Stellar / Soroban y consultoría técnica.
           </p>
@@ -403,6 +412,6 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </a>
 
-  <script src="main.js?v=4.1.0"></script>
+  <script src="main.js?v=4.2.0"></script>
 </body>
 </html>

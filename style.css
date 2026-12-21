@@ -8,7 +8,7 @@
   --border-subtle: rgba(148, 163, 184, 0.16);
   --border-strong: rgba(148, 163, 184, 0.30);
 
-  --ink-primary: #F1F5F9;
+  --ink-primary: #F8FAFC;
   --ink-secondary: #94A3B8;
   --ink-muted: #7C8FA6;
 
@@ -16,6 +16,7 @@
   --accent-olive-text: #A5B883;
   --accent-olive-soft: rgba(110, 127, 79, 0.16);
   --accent-olive-border: rgba(110, 127, 79, 0.45);
+  --accent-violet-text: #A78BFA;
   --accent-slate: #94A3B8;
 
   /* Compatibilidad con tablas de dashboards si se abren directamente */
@@ -63,11 +64,31 @@ body {
 }
 
 h1, h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
+  font-family: var(--font-body);
+  font-weight: 600;
   color: var(--ink-primary);
-  letter-spacing: -0.015em;
-  line-height: 1.08;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.title-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-size: 1.12em;
+}
+
+.accent-olive {
+  color: var(--accent-olive-text);
+}
+
+.accent-violet {
+  color: var(--accent-violet-text);
+}
+
+.accent-slate {
+  color: var(--accent-slate);
 }
 
 h3, h4 {
@@ -149,7 +170,7 @@ textarea:focus-visible {
 }
 
 .section-heading h2 {
-  font-size: clamp(2.1rem, 3.4vw, 2.85rem);
+  font-size: clamp(1.9rem, 3vw, 2.55rem);
   margin-bottom: 10px;
 }
 
@@ -330,7 +351,7 @@ textarea:focus-visible {
 }
 
 .hero h1 {
-  font-size: clamp(2.9rem, 5.2vw, 4.35rem);
+  font-size: clamp(2.5rem, 4.6vw, 3.75rem);
   margin-bottom: 10px;
 }
 
@@ -399,6 +420,44 @@ textarea:focus-visible {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 12px;
+  transition: border-color 0.22s ease;
+}
+
+.hero-portrait-card:hover {
+  border-color: var(--border-strong);
+}
+
+/* === MATRIZ DE PUNTOS MINIMALISTA === */
+.matrix-band {
+  background-color: var(--bg-base);
+  padding: 0 0 44px;
+}
+
+.matrix-frame {
+  height: 74px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-deep);
+  overflow: hidden;
+  position: relative;
+}
+
+.dot-matrix-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* === REVEALS SUAVES (INTERSECTION OBSERVER) === */
+.js-reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.js-reveal-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .portrait-frame {
@@ -561,10 +620,10 @@ textarea:focus-visible {
 }
 
 .e4c-center-title h3 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: clamp(1.7rem, 2.5vw, 2.15rem);
-  line-height: 1.1;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: clamp(1.35rem, 2.1vw, 1.65rem);
+  line-height: 1.18;
 }
 
 .e4c-center-desc {
@@ -704,6 +763,11 @@ textarea:focus-visible {
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 28px;
   align-items: start;
+  transition: border-color 0.22s ease;
+}
+
+.project-row:hover {
+  border-color: var(--border-strong);
 }
 
 .project-row-archive {
@@ -760,6 +824,11 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   height: 100%;
+  transition: border-color 0.22s ease;
+}
+
+.surface-card:hover {
+  border-color: var(--border-strong);
 }
 
 .trajectory-kicker {
@@ -807,7 +876,7 @@ textarea:focus-visible {
 }
 
 .contact-info h2 {
-  font-size: clamp(2.1rem, 3.4vw, 2.85rem);
+  font-size: clamp(1.9rem, 3vw, 2.55rem);
   margin-bottom: 10px;
 }
 
@@ -852,6 +921,11 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 18px;
+  transition: border-color 0.22s ease;
+}
+
+.contact-form:hover {
+  border-color: var(--border-strong);
 }
 
 .form-row {
@@ -1162,6 +1236,11 @@ textarea:focus-visible {
 
   .fan-card-left,
   .fan-card-right {
+    transform: none;
+  }
+
+  .js-reveal-ready .reveal {
+    opacity: 1;
     transform: none;
   }
 

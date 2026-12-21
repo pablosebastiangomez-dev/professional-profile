@@ -107,4 +107,137 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // --- Reveals suaves con IntersectionObserver (once: true) ---
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealEls = document.querySelectorAll('.reveal');
+
+  if (!prefersReducedMotion && 'IntersectionObserver' in window && revealEls.length) {
+    document.documentElement.classList.add('js-reveal-ready');
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  // --- Canvas minimalista de matriz de puntos ---
+  const canvas = document.getElementById('dot-matrix-canvas');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    if (ctx) {
+      let width = 0;
+      let height = 0;
+      let rafId = null;
+      let inViewport = true;
+
+      const resize = () => {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const rect = canvas.getBoundingClientRect();
+        width = Math.max(1, Math.floor(rect.width));
+        height = Math.max(1, Math.floor(rect.height));
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      };
+
+      const drawFrame = (timeMs) => {
+        ctx.clearRect(0, 0, width, height);
+        const spacingX = width < 600 ? 18 : 22;
+        const spacingY = 16;
+        const cols = Math.floor(width / spacingX);
+        const rows = Math.max(1, Math.floor((height - 14) / spacingY));
+        const offsetX = (width - (cols - 1) * spacingX) / 2;
+        const offsetY = (height - (rows - 1) * spacingY) / 2;
+        const t = timeMs * 0.0011;
+
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            const x = offsetX + c * spacingX;
+            const y = offsetY + r * spacingY;
+            const wave = Math.sin(c * 0.28 - t + r * 0.55) * 0.5 + 0.5;
+            const pulse = Math.pow(wave, 2.4);
+            const radius = 1.15 + pulse * 1.15;
+
+            if (pulse > 0.78 && (c + r) % 5 === 0) {
+              ctx.fillStyle = `rgba(167, 139, 250, ${0.35 + pulse * 0.45})`;
+            } else if (pulse > 0.52) {
+              ctx.fillStyle = `rgba(165, 184, 131, ${0.28 + pulse * 0.55})`;
+            } else {
+              ctx.fillStyle = `rgba(148, 163, 184, ${0.14 + pulse * 0.24})`;
+            }
+
+            ctx.beginPath();
+            ctx.arc(x, y, radius, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+      };
+
+      const stopLoop = () => {
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      };
+
+      const tick = (now) => {
+        if (document.hidden || !inViewport) {
+          rafId = null;
+          return;
+        }
+        drawFrame(now);
+        rafId = requestAnimationFrame(tick);
+      };
+
+      const startLoop = () => {
+        if (prefersReducedMotion || document.hidden || !inViewport || rafId !== null) return;
+        rafId = requestAnimationFrame(tick);
+      };
+
+      resize();
+      drawFrame(0);
+
+      if (!prefersReducedMotion) {
+        if ('IntersectionObserver' in window) {
+          const canvasObserver = new IntersectionObserver(
+            (entries) => {
+              inViewport = entries[0]?.isIntersecting ?? true;
+              if (inViewport) startLoop();
+              else stopLoop();
+            },
+            { threshold: 0.05 }
+          );
+          canvasObserver.observe(canvas);
+        }
+
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stopLoop();
+          else startLoop();
+        });
+
+        window.addEventListener('resize', () => {
+          resize();
+          drawFrame(performance.now());
+        }, { passive: true });
+
+        startLoop();
+      } else {
+        window.addEventListener('resize', () => {
+          resize();
+          drawFrame(0);
+        }, { passive: true });
+      }
+    }
+  }
 });
