@@ -154,9 +154,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const drawFrame = (timeMs) => {
         ctx.clearRect(0, 0, width, height);
         const spacingX = width < 600 ? 18 : 22;
-        const spacingY = 16;
+        const spacingY = 12;
         const cols = Math.floor(width / spacingX);
-        const rows = Math.max(1, Math.floor((height - 14) / spacingY));
+        const rows = Math.max(1, Math.min(2, Math.floor((height - 8) / spacingY)));
         const offsetX = (width - (cols - 1) * spacingX) / 2;
         const offsetY = (height - (rows - 1) * spacingY) / 2;
         const t = timeMs * 0.0011;
@@ -165,14 +165,12 @@ document.addEventListener('DOMContentLoaded', () => {
           for (let c = 0; c < cols; c++) {
             const x = offsetX + c * spacingX;
             const y = offsetY + r * spacingY;
-            const wave = Math.sin(c * 0.28 - t + r * 0.55) * 0.5 + 0.5;
+            const wave = Math.sin(c * 0.28 - t + r * 0.65) * 0.5 + 0.5;
             const pulse = Math.pow(wave, 2.4);
-            const radius = 1.15 + pulse * 1.15;
+            const radius = 1.05 + pulse * 0.95;
 
-            if (pulse > 0.78 && (c + r) % 5 === 0) {
-              ctx.fillStyle = `rgba(167, 139, 250, ${0.35 + pulse * 0.45})`;
-            } else if (pulse > 0.52) {
-              ctx.fillStyle = `rgba(165, 184, 131, ${0.28 + pulse * 0.55})`;
+            if (pulse > 0.52) {
+              ctx.fillStyle = `rgba(165, 184, 131, ${0.26 + pulse * 0.56})`;
             } else {
               ctx.fillStyle = `rgba(148, 163, 184, ${0.14 + pulse * 0.24})`;
             }

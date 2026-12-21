@@ -16,7 +16,6 @@
   --accent-olive-text: #A5B883;
   --accent-olive-soft: rgba(110, 127, 79, 0.16);
   --accent-olive-border: rgba(110, 127, 79, 0.45);
-  --accent-violet-text: #A78BFA;
   --accent-slate: #94A3B8;
 
   /* Compatibilidad con tablas de dashboards si se abren directamente */
@@ -81,10 +80,6 @@ h1, h2 {
 
 .accent-olive {
   color: var(--accent-olive-text);
-}
-
-.accent-violet {
-  color: var(--accent-violet-text);
 }
 
 .accent-slate {
@@ -159,6 +154,10 @@ textarea:focus-visible {
   padding: 88px 0;
   border-top: 1px solid var(--border-subtle);
   background-color: var(--bg-base);
+}
+
+section[id] {
+  scroll-margin-top: calc(var(--nav-height) + 20px);
 }
 
 .section-alt {
@@ -332,7 +331,7 @@ textarea:focus-visible {
 
 /* === HERO === */
 .hero {
-  padding: 72px 0 88px;
+  padding: 60px 0 64px;
   background-color: var(--bg-base);
 }
 
@@ -427,17 +426,15 @@ textarea:focus-visible {
   border-color: var(--border-strong);
 }
 
-/* === MATRIZ DE PUNTOS MINIMALISTA === */
+/* === MATRIZ DE PUNTOS MINIMALISTA (COMPACTA) === */
 .matrix-band {
-  background-color: var(--bg-base);
-  padding: 0 0 44px;
+  background-color: var(--bg-surface-deep);
+  border-top: 1px solid var(--border-subtle);
+  padding: 0;
 }
 
 .matrix-frame {
-  height: 74px;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  background-color: var(--bg-surface-deep);
+  height: 36px;
   overflow: hidden;
   position: relative;
 }
@@ -809,6 +806,10 @@ textarea:focus-visible {
 }
 
 /* === TRAYECTORIA === */
+#trayectoria {
+  padding-bottom: 104px;
+}
+
 .trajectory-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
