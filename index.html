@@ -19,10 +19,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=3.0.0">
+  <link rel="stylesheet" href="style.css?v=3.1.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido principal</a>
@@ -60,7 +60,7 @@
           <h1>Pablo Sebastián Gómez</h1>
           <p class="hero-role">Principal Web3 &amp; AI Architect</p>
           <p class="hero-summary">
-            Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero, combinados con experiencia en docencia secundaria en CABA. Actualmente enfocado en infraestructura EdTech/RegTech, IA aplicada y protocolos verificables sobre <strong>Stellar / Soroban</strong>.
+            Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero, combinados con docencia secundaria en CABA. Enfocado en infraestructura EdTech/RegTech, IA aplicada y protocolos verificables sobre <strong>Stellar / Soroban</strong>.
           </p>
 
           <div class="hero-actions">
@@ -115,7 +115,7 @@
     </section>
 
     <!-- PROYECTO PRINCIPAL: E4C -->
-    <section id="e4c" class="section section-e4c">
+    <section id="e4c" class="section section-alt">
       <div class="container">
         <div class="section-heading">
           <h2>Proyecto Principal</h2>
@@ -146,7 +146,7 @@
                 </p>
               </div>
             </div>
-            <span class="status-badge badge-olive">Piloto activo · CABA</span>
+            <span class="status-tag status-tag-active">Piloto activo · CABA</span>
           </header>
 
           <p class="flagship-description">
@@ -159,7 +159,7 @@
               <ul class="editorial-list">
                 <li>
                   <strong>Piloto activo con +200 estudiantes</strong>
-                  <span>Operación real en escuelas secundarias de la Ciudad Autónoma de Buenos Aires.</span>
+                  <span>Implementación en escuelas secundarias de la Ciudad Autónoma de Buenos Aires.</span>
                 </li>
                 <li>
                   <strong>2da Cohorte IncuBATe (GCBA) y Vos Lo Hacés</strong>
@@ -167,7 +167,7 @@
                 </li>
                 <li>
                   <strong>2x SCF Instaward</strong>
-                  <span>Doble reconocimiento del Stellar Community Fund por desarrollo técnico en el ecosistema Stellar.</span>
+                  <span>Doble reconocimiento del Stellar Community Fund por desarrollo sobre la red Stellar.</span>
                 </li>
                 <li>
                   <strong>Presentaciones internacionales y regionales</strong>
@@ -179,25 +179,17 @@
             <div class="flagship-subcard">
               <h4>Arquitectura y privacidad</h4>
               <ul class="bullet-list">
-                <li>Cumplimiento con <strong>Ley EDI CABA</strong> y protección de datos personales bajo <strong>Leyes 25.326 y 26.061</strong>.</li>
-                <li>Identidad escolar seudonimizada mediante <code>student_hash</code> con <strong>cero PII on-chain</strong>.</li>
-                <li>Aislamiento de datos con PostgreSQL RLS, Edge Functions y autenticación moderna con Passkeys y Pollar.</li>
+                <li>Alineación a la <strong>Ley EDI CABA</strong> y protección de datos personales bajo <strong>Leyes 25.326 y 26.061</strong>.</li>
+                <li>Seudonimización con <code>student_hash</code> y <strong>cero PII on-chain</strong>.</li>
+                <li>Aislamiento de datos con PostgreSQL RLS, Edge Functions y autenticación con Passkeys y Pollar.</li>
               </ul>
 
-              <h4 class="subcard-stack-title">Stack de E4C</h4>
-              <ul class="stack-list" aria-label="Stack tecnológico de E4C">
-                <li>React 18</li>
-                <li>TypeScript</li>
-                <li>Vite</li>
-                <li>Tailwind CSS v4</li>
-                <li>Node.js</li>
-                <li>Supabase (PostgreSQL, Edge Functions, RLS)</li>
-                <li>Stellar SDK</li>
-                <li>Soroban (Rust)</li>
-                <li>Pollar</li>
-                <li>Passkeys</li>
-                <li>Vercel</li>
-              </ul>
+              <div class="mono-stack-block">
+                <span class="mono-stack-label">Stack tecnológico</span>
+                <p class="mono-stack-line">
+                  React 18 · TypeScript · Vite · Tailwind CSS v4 · Node.js · Supabase (PostgreSQL, Edge Functions, RLS) · Stellar SDK · Soroban (Rust) · Pollar · Passkeys · Vercel
+                </p>
+              </div>
             </div>
           </div>
         </article>
@@ -209,91 +201,78 @@
       <div class="container">
         <div class="section-heading">
           <h2>Otros Desarrollos en Curso</h2>
-          <p class="section-lead">Protocolos de credenciales verificables, reputación e integridad documental.</p>
+          <p class="section-lead">Protocolos verificables de credenciales, reputación e integridad documental.</p>
         </div>
 
-        <div class="projects-stack-layout">
+        <div class="projects-list">
           <article class="project-row">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>MagistraPass <code class="version-code">V3.0</code></h3>
-                <span class="status-badge badge-slate">En desarrollo</span>
+                <span class="status-tag">En desarrollo</span>
               </div>
               <p>
                 Plataforma de credenciales verificables para docentes con ciclo de vida completo de emisión, renovación y revocación de certificados.
               </p>
             </div>
-            <ul class="stack-list project-row-tags" aria-label="Stack de MagistraPass V3.0">
-              <li>Stellar</li>
-              <li>Soroban (Rust)</li>
-              <li>Pollar</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Vitest</li>
-              <li>GitHub Actions CI</li>
-              <li>Vercel</li>
-            </ul>
+            <div class="project-row-stack">
+              <span class="mono-stack-label">Stack</span>
+              <p class="mono-stack-line">Stellar · Soroban (Rust) · Pollar · React · TypeScript · Vitest · GitHub Actions CI · Vercel</p>
+            </div>
           </article>
 
           <article class="project-row">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>MeritGate <code class="version-code">V2.0.0</code></h3>
-                <span class="status-badge badge-slate">En desarrollo</span>
+                <span class="status-tag">En desarrollo</span>
               </div>
               <p>
                 Protocolo de acceso a eventos basado en mérito, reputación verificable y auditoría post-evento con IA.
               </p>
             </div>
-            <ul class="stack-list project-row-tags" aria-label="Stack de MeritGate V2.0.0">
-              <li>Stellar</li>
-              <li>Soroban (Rust)</li>
-              <li>Pollar</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Vite</li>
-              <li>Node.js</li>
-              <li>Vercel</li>
-            </ul>
+            <div class="project-row-stack">
+              <span class="mono-stack-label">Stack</span>
+              <p class="mono-stack-line">Stellar · Soroban (Rust) · Pollar · React · TypeScript · Vite · Node.js · Vercel</p>
+            </div>
           </article>
 
-          <article class="project-row project-row-muted">
+          <article class="project-row project-row-archive">
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>NewsChain</h3>
-                <span class="status-badge badge-muted">Archivo · Hackathon</span>
+                <span class="status-tag status-tag-muted">Archivo · Hackathon</span>
               </div>
               <p>
                 MVP de trazabilidad y procedencia para periodismo digital desarrollado para Hackathon Media Party / Truth Tech Initiative.
               </p>
             </div>
-            <ul class="stack-list project-row-tags" aria-label="Stack de NewsChain">
-              <li>Solidity</li>
-              <li>MetaMask</li>
-              <li>Polygon Amoy</li>
-            </ul>
+            <div class="project-row-stack">
+              <span class="mono-stack-label">Stack</span>
+              <p class="mono-stack-line">Solidity · MetaMask · Polygon Amoy</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <!-- TRAYECTORIA -->
-    <section id="trayectoria" class="section">
+    <section id="trayectoria" class="section section-alt">
       <div class="container">
         <div class="section-heading">
           <h2>Trayectoria</h2>
-          <p class="section-lead">Ingeniería de sistemas críticos en finanzas y práctica directa en educación secundaria.</p>
+          <p class="section-lead">Sistemas críticos en operaciones financieras y práctica directa en educación secundaria.</p>
         </div>
 
         <div class="trajectory-grid">
-          <article class="trajectory-card">
+          <article class="surface-card">
             <h3>+20 años en sistemas y operaciones financieras</h3>
             <p>
               Liderazgo en arquitectura de software, ingeniería de datos, bases de datos corporativas de alta disponibilidad y operaciones de sistemas en el sector financiero, dirigiendo equipos IT y procesos ETL críticos.
             </p>
           </article>
 
-          <article class="trajectory-card">
+          <article class="surface-card">
             <h3>Docencia secundaria en CABA</h3>
             <p>
               Experiencia directa frente a cursos de nivel secundario en la Ciudad Autónoma de Buenos Aires, integrando tecnología en el aula y traduciendo necesidades pedagógicas reales en infraestructura EdTech segura y verificable.
@@ -303,7 +282,7 @@
       </div>
     </section>
 
-    <!-- MATRIZ DE HABILIDADES TÉCNICAS -->
+    <!-- STACK TÉCNICO -->
     <section id="habilidades" class="section">
       <div class="container">
         <div class="section-heading">
@@ -311,58 +290,29 @@
           <p class="section-lead">Tecnologías principales en producción, infraestructura y arquitectura de protocolos.</p>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card">
+        <div class="skills-table">
+          <div class="skill-row">
             <h3>Web3 &amp; Identidad</h3>
-            <ul class="stack-list">
-              <li>Stellar SDK</li>
-              <li>Soroban (Rust)</li>
-              <li>Pollar</li>
-              <li>Passkeys</li>
-              <li>Solidity</li>
-            </ul>
+            <p class="mono-stack-line">Stellar SDK · Soroban (Rust) · Pollar · Passkeys · Solidity</p>
           </div>
-
-          <div class="skill-card">
+          <div class="skill-row">
             <h3>Frontend</h3>
-            <ul class="stack-list">
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Vite</li>
-              <li>Tailwind CSS v4</li>
-            </ul>
+            <p class="mono-stack-line">React · TypeScript · Vite · Tailwind CSS v4</p>
           </div>
-
-          <div class="skill-card">
+          <div class="skill-row">
             <h3>Backend &amp; Datos</h3>
-            <ul class="stack-list">
-              <li>Node.js</li>
-              <li>Python (Pandas, NumPy)</li>
-              <li>Supabase (PostgreSQL, Edge Functions, RLS)</li>
-              <li>SQL Server</li>
-              <li>MySQL</li>
-              <li>Big Data / ETL</li>
-            </ul>
+            <p class="mono-stack-line">Node.js · Python (Pandas, NumPy) · Supabase (PostgreSQL, Edge Functions, RLS) · SQL Server · MySQL · Big Data / ETL</p>
           </div>
-
-          <div class="skill-card">
+          <div class="skill-row">
             <h3>Infraestructura &amp; Liderazgo</h3>
-            <ul class="stack-list">
-              <li>Docker</li>
-              <li>Vercel</li>
-              <li>Git / GitHub</li>
-              <li>GitHub Actions CI</li>
-              <li>AWS Route 53</li>
-              <li>Dirección de equipos IT</li>
-              <li>Arquitectura privacy-first</li>
-            </ul>
+            <p class="mono-stack-line">Docker · Vercel · Git / GitHub · GitHub Actions CI · AWS Route 53 · Dirección de equipos IT · Arquitectura privacy-first</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CONTACTO -->
-    <section id="contacto" class="section section-contact">
+    <section id="contacto" class="section section-alt">
       <div class="container contact-layout">
         <div class="contact-info">
           <h2>Contacto</h2>
@@ -439,6 +389,6 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </a>
 
-  <script src="main.js?v=3.0.0"></script>
+  <script src="main.js?v=3.1.0"></script>
 </body>
 </html>
