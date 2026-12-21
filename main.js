@@ -70,4 +70,41 @@ document.addEventListener('DOMContentLoaded', () => {
       showFallback();
     }
   }
+
+  // --- Formulario de contacto con contingencia mailto ---
+  const contactForm = document.getElementById('contact-form');
+  const contactStatus = document.getElementById('contact-status');
+  const contactSubmit = document.getElementById('contact-submit');
+
+  if (contactForm && contactStatus && contactSubmit) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      contactStatus.classList.remove('is-error');
+      contactStatus.textContent = 'Enviando mensaje...';
+      contactSubmit.disabled = true;
+
+      const formData = new FormData(contactForm);
+      const name = String(formData.get('name') || '').trim();
+      const message = String(formData.get('message') || '').trim();
+      const mailtoHref = `mailto:pablo@e4c.education?subject=${encodeURIComponent(`Contacto desde portfolio — ${name || 'Consulta'}`)}&body=${encodeURIComponent(message)}`;
+
+      try {
+        const res = await fetch(contactForm.action, {
+          method: 'POST',
+          body: formData,
+          headers: { Accept: 'application/json' }
+        });
+
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        contactForm.reset();
+        contactStatus.textContent = 'Mensaje enviado. Te respondo a la brevedad.';
+      } catch {
+        contactStatus.classList.add('is-error');
+        contactStatus.innerHTML = `No se pudo enviar el formulario en este momento. Podés escribir directo a <a href="${mailtoHref}">pablo@e4c.education</a>.`;
+      } finally {
+        contactSubmit.disabled = false;
+      }
+    });
+  }
 });

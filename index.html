@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=4.0.0">
+  <link rel="stylesheet" href="style.css?v=4.1.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido principal</a>
@@ -68,24 +68,12 @@
             <a href="#contacto" class="btn btn-secondary">Contactar</a>
           </div>
 
-          <dl class="hero-contact-strip" aria-label="Datos de contacto directo">
-            <div>
-              <dt>Web institucional</dt>
-              <dd><a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">e4c.education</a></dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:pablo@e4c.education">pablo@e4c.education</a></dd>
-            </div>
-            <div>
-              <dt>Teléfono</dt>
-              <dd><a href="tel:+5491126348727">+54 9 11 2634-8727</a></dd>
-            </div>
-            <div>
-              <dt>Código</dt>
-              <dd><a href="https://github.com/pablosebastiangomez-dev" target="_blank" rel="noopener noreferrer">GitHub</a></dd>
-            </div>
-          </dl>
+          <ul class="hero-contact-bar" aria-label="Datos de contacto directo">
+            <li><a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">e4c.education</a></li>
+            <li><a href="mailto:pablo@e4c.education">pablo@e4c.education</a></li>
+            <li><a href="tel:+5491126348727">+54 9 11 2634-8727</a></li>
+            <li><a href="https://github.com/pablosebastiangomez-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
         </div>
 
         <figure class="hero-portrait-card">
@@ -193,20 +181,24 @@
         <!-- Banda de tracción y validación -->
         <div class="traction-strip" aria-label="Tracción y validación institucional de E4C">
           <div class="traction-item">
-            <strong>+200 estudiantes</strong>
-            <span>Piloto activo en escuelas secundarias de CABA.</span>
+            <span class="traction-label">Adopción</span>
+            <strong>+200 estudiantes en CABA</strong>
+            <span>Piloto activo en escuelas secundarias.</span>
           </div>
           <div class="traction-item">
-            <strong>IncuBATe (GCBA) &amp; Vos Lo Hacés</strong>
-            <span>2da Cohorte de incubación y fase de consolidación.</span>
+            <span class="traction-label">Incubación</span>
+            <strong>IncuBATe GCBA &amp; Vos Lo Hacés</strong>
+            <span>2da Cohorte y fase de consolidación.</span>
           </div>
           <div class="traction-item">
+            <span class="traction-label">Ecosistema</span>
             <strong>2x SCF Instaward</strong>
-            <span>Doble reconocimiento del Stellar Community Fund.</span>
+            <span>Stellar Community Fund.</span>
           </div>
           <div class="traction-item">
-            <strong>Escenarios internacionales</strong>
-            <span>HackMeridian / Meridian, Tech Show VIP (Lisboa) y Stellar House (CDMX y São Paulo).</span>
+            <span class="traction-label">Presentaciones</span>
+            <strong>HackMeridian / Meridian</strong>
+            <span>Tech Show VIP (Lisboa) y Stellar House (CDMX y São Paulo).</span>
           </div>
         </div>
       </div>
@@ -224,8 +216,8 @@
           <article class="project-row">
             <div class="project-row-main">
               <div class="project-row-head">
-                <h3>MagistraPass <code class="version-code">V3.0</code></h3>
-                <span class="status-tag">En desarrollo</span>
+                <h3>MagistraPass</h3>
+                <span class="project-meta-mono">V3.0 · En desarrollo</span>
               </div>
               <p>
                 Plataforma de credenciales verificables para docentes con ciclo de vida completo de emisión, renovación y revocación de certificados.
@@ -240,8 +232,8 @@
           <article class="project-row">
             <div class="project-row-main">
               <div class="project-row-head">
-                <h3>MeritGate <code class="version-code">V2.0.0</code></h3>
-                <span class="status-tag">En desarrollo</span>
+                <h3>MeritGate</h3>
+                <span class="project-meta-mono">V2.0.0 · En desarrollo</span>
               </div>
               <p>
                 Protocolo de acceso a eventos basado en mérito, reputación verificable y auditoría post-evento con IA.
@@ -257,7 +249,7 @@
             <div class="project-row-main">
               <div class="project-row-head">
                 <h3>NewsChain</h3>
-                <span class="status-tag status-tag-muted">Archivo · Hackathon</span>
+                <span class="project-meta-mono project-meta-muted">Archivo · Hackathon</span>
               </div>
               <p>
                 MVP de trazabilidad y procedencia para periodismo digital desarrollado para Hackathon Media Party / Truth Tech Initiative.
@@ -282,16 +274,18 @@
 
         <div class="trajectory-grid">
           <article class="surface-card">
-            <h3>+20 años en sistemas y operaciones financieras</h3>
+            <span class="trajectory-kicker">Sector financiero · +20 años</span>
+            <h3>Sistemas y operaciones financieras</h3>
             <p>
-              Liderazgo en arquitectura de software, ingeniería de datos, bases de datos corporativas de alta disponibilidad y operaciones de sistemas en el sector financiero, dirigiendo equipos IT y procesos ETL críticos.
+              Liderazgo en arquitectura de software, ingeniería de datos, bases de datos de alta disponibilidad y operaciones críticas en el sector financiero, dirigiendo equipos IT y procesos ETL a escala.
             </p>
           </article>
 
           <article class="surface-card">
+            <span class="trajectory-kicker">Educación pública y privada · CABA</span>
             <h3>Docencia secundaria en CABA</h3>
             <p>
-              Experiencia directa frente a cursos de nivel secundario en la Ciudad Autónoma de Buenos Aires, integrando tecnología en el aula y traduciendo necesidades pedagógicas reales en infraestructura EdTech segura y verificable.
+              Práctica directa frente a cursos de nivel secundario en la Ciudad Autónoma de Buenos Aires, traduciendo necesidades reales del aula en infraestructura EdTech segura, auditable y privacy-first.
             </p>
           </article>
         </div>
@@ -364,7 +358,7 @@
           </ul>
         </div>
 
-        <form action="https://formspree.io/f/xkgdqywl" method="POST" class="contact-form">
+        <form id="contact-form" action="https://formspree.io/f/xkgdqywl" method="POST" class="contact-form">
           <div class="form-row">
             <div class="form-group">
               <label for="contact-name">Nombre</label>
@@ -379,7 +373,11 @@
             <label for="contact-message">Mensaje</label>
             <textarea id="contact-message" name="message" placeholder="Contame sobre tu proyecto, consulta o propuesta..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+          <button type="submit" id="contact-submit" class="btn btn-primary btn-block">Enviar mensaje</button>
+          <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-fallback-note">
+            ¿Preferís correo directo? Escribime a <a href="mailto:pablo@e4c.education">pablo@e4c.education</a>.
+          </p>
         </form>
       </div>
     </section>
@@ -405,6 +403,6 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </a>
 
-  <script src="main.js?v=4.0.0"></script>
+  <script src="main.js?v=4.1.0"></script>
 </body>
 </html>
