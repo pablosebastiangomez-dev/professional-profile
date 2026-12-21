@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=3.1.0">
+  <link rel="stylesheet" href="style.css?v=4.0.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido principal</a>
@@ -64,7 +64,7 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#e4c" class="btn btn-primary">Ver proyecto principal</a>
+            <a href="#e4c" class="btn btn-primary">Explorar E4C</a>
             <a href="#contacto" class="btn btn-secondary">Contactar</a>
           </div>
 
@@ -114,17 +114,30 @@
       </div>
     </section>
 
-    <!-- PROYECTO PRINCIPAL: E4C -->
+    <!-- PROYECTO PRINCIPAL: ABANICO HORIZONTAL TASTE LABS CON E4C AL CENTRO -->
     <section id="e4c" class="section section-alt">
       <div class="container">
         <div class="section-heading">
           <h2>Proyecto Principal</h2>
-          <p class="section-lead">Infraestructura EdTech/RegTech diseñada bajo arquitectura privacy-first y verificabilidad criptográfica.</p>
+          <p class="section-lead">E4C al centro de la arquitectura: gestión áulica, tutoría socrática con IA y privacidad verificable.</p>
         </div>
 
-        <article class="flagship-panel">
-          <header class="flagship-header">
-            <div class="flagship-identity">
+        <div class="architecture-fan" aria-label="Arquitectura y núcleo de E4C">
+          <!-- Placa izquierda: Privacidad y RegTech -->
+          <aside class="fan-card fan-card-side fan-card-left">
+            <span class="fan-card-kicker">Privacidad &amp; RegTech</span>
+            <h3>Diseño privacy-first</h3>
+            <ul class="fan-points">
+              <li>Alineación a la <strong>Ley EDI CABA</strong> para entornos educativos digitales.</li>
+              <li>Cumplimiento de protección de datos bajo <strong>Leyes 25.326 y 26.061</strong>.</li>
+              <li>Seudonimización con <code>student_hash</code> y <strong>cero PII on-chain</strong>.</li>
+              <li>Aislamiento con PostgreSQL RLS y acceso mediante Passkeys.</li>
+            </ul>
+          </aside>
+
+          <!-- Placa central protagónica: E4C -->
+          <article class="fan-card fan-card-center">
+            <header class="e4c-center-head">
               <div class="e4c-logo-wrap">
                 <picture>
                   <source srcset="img/logo-e4c.webp" type="image/webp">
@@ -138,65 +151,68 @@
                   >
                 </picture>
               </div>
-              <div>
+              <div class="e4c-center-title">
+                <span class="fan-card-kicker kicker-olive">Founder &amp; CTO · Piloto activo</span>
                 <h3>E4C — Educación para el Crecimiento</h3>
-                <p class="flagship-role">
-                  Founder &amp; CTO ·
-                  <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer">https://www.e4c.education</a>
-                </p>
+              </div>
+            </header>
+
+            <p class="e4c-center-desc">
+              Plataforma EdTech/RegTech de gestión áulica y tutoría socrática con IA para escuelas secundarias de CABA. Piloto activo con <strong>+200 estudiantes</strong>, combinando operación escolar real con verificabilidad criptográfica sin exponer datos personales.
+            </p>
+
+            <div class="e4c-center-footer">
+              <a href="https://www.e4c.education" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Visitar e4c.education
+              </a>
+              <span class="e4c-domain-note">https://www.e4c.education</span>
+            </div>
+          </article>
+
+          <!-- Placa derecha: Protocolo y Stack -->
+          <aside class="fan-card fan-card-side fan-card-right">
+            <span class="fan-card-kicker">Protocolo &amp; Stack</span>
+            <h3>Infraestructura E4C</h3>
+            <div class="fan-stack-groups">
+              <div>
+                <span class="mono-stack-label">Web3 &amp; Auth</span>
+                <p class="mono-stack-line">Stellar SDK · Soroban (Rust) · Pollar · Passkeys</p>
+              </div>
+              <div>
+                <span class="mono-stack-label">Aplicación</span>
+                <p class="mono-stack-line">React 18 · TypeScript · Vite · Tailwind CSS v4</p>
+              </div>
+              <div>
+                <span class="mono-stack-label">Datos &amp; Cloud</span>
+                <p class="mono-stack-line">Node.js · Supabase (PostgreSQL, Edge Functions, RLS) · Vercel</p>
               </div>
             </div>
-            <span class="status-tag status-tag-active">Piloto activo · CABA</span>
-          </header>
+          </aside>
+        </div>
 
-          <p class="flagship-description">
-            Plataforma EdTech/RegTech de gestión áulica y tutoría socrática con IA para escuelas secundarias de CABA, alineada a la <strong>Ley EDI CABA</strong> y a estándares estrictos de privacidad de datos (Leyes 25.326 y 26.061, seudonimización mediante <code>student_hash</code> y <strong>cero PII on-chain</strong>).
-          </p>
-
-          <div class="flagship-columns">
-            <div class="flagship-subcard">
-              <h4>Tracción y validación</h4>
-              <ul class="editorial-list">
-                <li>
-                  <strong>Piloto activo con +200 estudiantes</strong>
-                  <span>Implementación en escuelas secundarias de la Ciudad Autónoma de Buenos Aires.</span>
-                </li>
-                <li>
-                  <strong>2da Cohorte IncuBATe (GCBA) y Vos Lo Hacés</strong>
-                  <span>Acompañamiento institucional del Gobierno de la Ciudad y fase de consolidación.</span>
-                </li>
-                <li>
-                  <strong>2x SCF Instaward</strong>
-                  <span>Doble reconocimiento del Stellar Community Fund por desarrollo sobre la red Stellar.</span>
-                </li>
-                <li>
-                  <strong>Presentaciones internacionales y regionales</strong>
-                  <span>HackMeridian / Meridian y Tech Show VIP (Lisboa), y Stellar House (CDMX y São Paulo).</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="flagship-subcard">
-              <h4>Arquitectura y privacidad</h4>
-              <ul class="bullet-list">
-                <li>Alineación a la <strong>Ley EDI CABA</strong> y protección de datos personales bajo <strong>Leyes 25.326 y 26.061</strong>.</li>
-                <li>Seudonimización con <code>student_hash</code> y <strong>cero PII on-chain</strong>.</li>
-                <li>Aislamiento de datos con PostgreSQL RLS, Edge Functions y autenticación con Passkeys y Pollar.</li>
-              </ul>
-
-              <div class="mono-stack-block">
-                <span class="mono-stack-label">Stack tecnológico</span>
-                <p class="mono-stack-line">
-                  React 18 · TypeScript · Vite · Tailwind CSS v4 · Node.js · Supabase (PostgreSQL, Edge Functions, RLS) · Stellar SDK · Soroban (Rust) · Pollar · Passkeys · Vercel
-                </p>
-              </div>
-            </div>
+        <!-- Banda de tracción y validación -->
+        <div class="traction-strip" aria-label="Tracción y validación institucional de E4C">
+          <div class="traction-item">
+            <strong>+200 estudiantes</strong>
+            <span>Piloto activo en escuelas secundarias de CABA.</span>
           </div>
-        </article>
+          <div class="traction-item">
+            <strong>IncuBATe (GCBA) &amp; Vos Lo Hacés</strong>
+            <span>2da Cohorte de incubación y fase de consolidación.</span>
+          </div>
+          <div class="traction-item">
+            <strong>2x SCF Instaward</strong>
+            <span>Doble reconocimiento del Stellar Community Fund.</span>
+          </div>
+          <div class="traction-item">
+            <strong>Escenarios internacionales</strong>
+            <span>HackMeridian / Meridian, Tech Show VIP (Lisboa) y Stellar House (CDMX y São Paulo).</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- OTROS DESARROLLOS EN CURSO -->
+    <!-- OTROS DESARROLLOS EN CURSO (SIN URLs) -->
     <section id="proyectos" class="section">
       <div class="container">
         <div class="section-heading">
@@ -389,6 +405,6 @@
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </a>
 
-  <script src="main.js?v=3.1.0"></script>
+  <script src="main.js?v=4.0.0"></script>
 </body>
 </html>
