@@ -18,16 +18,6 @@
   --accent-olive-border: rgba(110, 127, 79, 0.45);
   --accent-slate: #94A3B8;
 
-  /* Compatibilidad con tablas de dashboards si se abren directamente */
-  --bg-dark: #0B111A;
-  --bg-card: #152236;
-  --text-primary: #F1F5F9;
-  --text-secondary: #94A3B8;
-  --accent-blue: #94A3B8;
-  --border-color: rgba(148, 163, 184, 0.16);
-  --color-green: #A5B883;
-  --color-red: #D97777;
-
   --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;

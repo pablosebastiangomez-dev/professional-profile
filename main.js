@@ -101,7 +101,15 @@ document.addEventListener('DOMContentLoaded', () => {
         contactStatus.textContent = 'Mensaje enviado. Te respondo a la brevedad.';
       } catch {
         contactStatus.classList.add('is-error');
-        contactStatus.innerHTML = `No se pudo enviar el formulario en este momento. Podés escribir directo a <a href="${mailtoHref}">pablo@e4c.education</a>.`;
+        contactStatus.textContent = '';
+        contactStatus.appendChild(
+          document.createTextNode('No se pudo enviar el formulario en este momento. Podés escribir directo a ')
+        );
+        const mailLink = document.createElement('a');
+        mailLink.href = mailtoHref;
+        mailLink.textContent = 'pablo@e4c.education';
+        contactStatus.appendChild(mailLink);
+        contactStatus.appendChild(document.createTextNode('.'));
       } finally {
         contactSubmit.disabled = false;
       }

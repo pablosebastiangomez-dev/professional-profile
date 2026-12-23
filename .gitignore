@@ -1,8 +1,5 @@
 node_modules/
-*.webp
 package-lock.json
 style.min.css
-dashboard-crypto.min.js
-dashboard-movers.min.js
 main.min.js
 .vercel
