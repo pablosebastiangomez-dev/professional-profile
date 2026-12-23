@@ -1,0 +1,42 @@
+# Pablo Sebastián Gómez — Founder & CTO | Principal Web3 & AI Architect
+
+> Tarjeta corporativa y perfil técnico de Pablo Sebastián Gómez (CABA, Argentina). Más de 20 años liderando arquitectura de software, datos y operaciones de sistemas en el sector financiero, combinados con docencia secundaria en CABA. Enfocado en infraestructura EdTech/RegTech privacy-first, IA aplicada y protocolos verificables sobre Stellar / Soroban.
+
+- Sitio del perfil: https://professional-profile-pi.vercel.app/
+- Web institucional (E4C): https://www.e4c.education
+- Email: pablo@e4c.education
+- Teléfono / WhatsApp: +54 9 11 2634-8727
+- Ubicación: Ciudad Autónoma de Buenos Aires (CABA), Argentina
+- GitHub: https://github.com/pablosebastiangomez-dev
+- LinkedIn: https://www.linkedin.com/in/pablo-sebastian-gomez/
+
+## Proyecto Principal
+
+### E4C — Educación para el Crecimiento (https://www.e4c.education)
+- Rol: Founder & CTO
+- Descripción: Plataforma EdTech/RegTech de gestión áulica y tutoría socrática con IA para escuelas secundarias de CABA.
+- Privacidad y cumplimiento: Alineada a la Ley EDI CABA y a estándares de protección de datos personales (Leyes 25.326 y 26.061), con seudonimización mediante `student_hash` y cero PII on-chain.
+- Tracción y validación:
+  - Piloto activo con +200 estudiantes en escuelas secundarias de CABA.
+  - 2da Cohorte IncuBATe (GCBA) y fase de consolidación Vos Lo Hacés.
+  - 2x SCF Instaward (Stellar Community Fund).
+  - Presentaciones en HackMeridian / Meridian y Tech Show VIP (Lisboa), y Stellar House (CDMX y São Paulo).
+- Stack: React 18, TypeScript, Vite, Tailwind CSS v4, Node.js, Supabase (PostgreSQL, Edge Functions, RLS), Stellar SDK, Soroban (Rust), Pollar, Passkeys, Vercel.
+
+## Otros Desarrollos en Curso
+
+- **MagistraPass V3.0** (en desarrollo): Plataforma de credenciales verificables para docentes con ciclo de vida completo de emisión, renovación y revocación de certificados. Stack: Stellar, Soroban (Rust), Pollar, React, TypeScript, Vitest, GitHub Actions CI, Vercel.
+- **MeritGate V2.0.0** (en desarrollo): Protocolo de acceso a eventos basado en mérito, reputación verificable y auditoría post-evento con IA. Stack: Stellar, Soroban (Rust), Pollar, React, TypeScript, Vite, Node.js, Vercel.
+- **NewsChain** (archivo — Hackathon Media Party / Truth Tech Initiative): MVP de trazabilidad y procedencia para periodismo digital. Stack: Solidity, MetaMask, Polygon Amoy.
+
+## Trayectoria
+
+- **+20 años en sistemas y operaciones financieras:** Arquitectura de software, ingeniería de datos, bases de datos de alta disponibilidad, procesos ETL críticos y dirección de equipos IT en el sector financiero.
+- **Docencia secundaria en CABA:** Práctica directa frente a cursos de nivel secundario en la Ciudad Autónoma de Buenos Aires.
+
+## Stack Técnico
+
+- **Web3 & Identidad:** Stellar SDK, Soroban (Rust), Pollar, Passkeys, Solidity.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS v4.
+- **Backend & Datos:** Node.js, Python (Pandas, NumPy), Supabase (PostgreSQL, Edge Functions, RLS), SQL Server, MySQL, Big Data / ETL.
+- **Infraestructura & Liderazgo:** Docker, Vercel, Git/GitHub, GitHub Actions CI, AWS Route 53, dirección de equipos IT, arquitectura privacy-first.

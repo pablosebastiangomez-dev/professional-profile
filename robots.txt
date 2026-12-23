@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Motores de búsqueda y respuesta con IA
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://professional-profile-pi.vercel.app/sitemap.xml
